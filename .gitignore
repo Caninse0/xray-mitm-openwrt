@@ -54,3 +54,4 @@ __pycache__/
 **/installed-packages-with-versions.txt
 **/mycert.crt
 **/mycert.key
+.openbitfun/
